@@ -1,5 +1,3 @@
-# Sintaxis
-
 ## Declaración de variables
 
 Existen solo 2 tipos de variables:
