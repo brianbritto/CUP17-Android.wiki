@@ -1,6 +1,6 @@
 _Bienvenido nuevamente al curso de Android. Mi nombre es `Brian Britto` pero puedes decirme `Snyder` :+1:_
 
-_En esta oportunidad voy a acompañarte durante la semana 3 y 4 enseñándote las bondades de **Kotlin**.
+_En esta oportunidad voy a acompañarte durante la semana 3 y 4 enseñándote las bondades de **Kotlin**._
 
 * Mira los videos para profundizar en el desarrollo del curso.
 * Algo que me gusta es hablar con la gente, entonces, no dudes en hablar conmigo vía chat o facebook.
