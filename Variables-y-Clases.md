@@ -18,3 +18,13 @@ Ejm:
 `val curso = 'Android'`
 
 `curso = 'IOS' // La variable de tipo val cambió su valor. :(`
+
+## Clases
+
+Otro cosa revolucionaria y alucinante de Kotlin sobre cualquier lenguajes como Java o C++ es la declaración de las Clases.
+
+Kotlin utiliza las famosas properties donde ya no es necesario declarar getter & Setter para los atributos.
+
+Ejm:
+
+`class Estudiante(nombre: String, curso : String, edad : Int)`
