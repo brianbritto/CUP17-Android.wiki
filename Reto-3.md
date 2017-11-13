@@ -1,0 +1,1 @@
+En este reto aplicarás los conocimientos aprendidos en la semana 1 y 2 pero con Kotlin.
