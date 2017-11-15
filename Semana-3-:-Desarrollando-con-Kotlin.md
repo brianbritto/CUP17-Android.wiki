@@ -12,4 +12,6 @@ Kotlin es un lenguaje de programación de tipado estático que corre sobre la M�
 
 Kotlin es un lenguaje moderno como que utiliza los conceptos y características de Javascript, Swift y otros. Actualmente es respaldado por Google para desarrollar aplicaciones Android.
 
+> Lectura Recomendada: [12 razones por las que usar Kotlin para Android desde hoy](https://devexperto.com/12-razones-usar-kotlin-android/)
+
 ![Kotlin Android](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAA16AAAAJDZkYmU2ODM0LWZiZWQtNDc5NS1hMTYxLWM3MTM2ZjBmODI5NQ.jpg)
